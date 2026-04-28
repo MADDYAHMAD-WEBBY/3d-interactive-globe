@@ -514,7 +514,7 @@ export function Globe3D({
   );
 
   return (
-    <div className={cn("relative h-[500px] w-full", className)}>
+    <div className={cn("relative h-full w-full", className)}>
       <Canvas
         gl={{
           antialias: true,
