@@ -1,0 +1,6 @@
+{
+  "name": "3D Interactive Globe",
+  "description": "A high-performance 3D Earth visualization built with React Three Fiber and shadcn/ui components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
